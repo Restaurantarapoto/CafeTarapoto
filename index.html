@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Tarapoto</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.google.com/specimen/Lobster+Two?preview.script=Latn"
+        rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Lobster Two', serif;
+            background-color: #f5f1ea;
+            color: #333;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #3e2723;
+            padding: 15px 30px;
+            color: white;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 40px;
+        }
+
+        .logo h1 {
+            font-family: 'Shadows Into Light', cursive;
+            font-size: 28px;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #ffd54f;
+        }
+
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        footer {
+            background: #3e2723;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .logo h1 {
+                font-size: 22px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                font-size: 20px;
+                height: 200px;
+            }
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1047/1047462.png" alt="logo">
+            <h1>Café Tarapoto</h1>
+        </div>
+
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#menu">Menú</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+
+        </nav>
+    </header>
+
+
+    <section class="hero">
+        Bienvenido a tu lugar favorito
+    </section>
+
+    <div class="container" id="menu">
+        <h2>Menú</h2>
+
+        <div class="menu">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+                <h3>Café Espresso</h3>
+                <p>S/ 5.00</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+                <h3>Cappuccino</h3>
+                <p>S/ 8.00</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b">
+                <h3>Pastel de Chocolate</h3>
+                <p>S/ 10.00</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+                <h3>Sandwich Especial</h3>
+                <p>S/ 12.00</p>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Café Tarapoto - Todos los derechos reservados
+    </footer>
+
+</body>
+
+</html>

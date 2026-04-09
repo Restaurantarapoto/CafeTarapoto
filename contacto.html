@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Café Tarapoto</title>
+
+    <link href="https://fonts.google.com/specimen/Lobster+Two?preview.script=Latn"
+        rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Lobster Two', serif;
+            background: #f5f1ea;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #3e2723;
+            padding: 15px 30px;
+            color: white;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 40px;
+        }
+
+        .logo h1 {
+            font-family: 'Shadows Into Light', cursive;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #ffd54f;
+        }
+
+        .container {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 25px;
+        }
+
+        .whatsapp {
+            display: block;
+            text-align: center;
+            background: #25D366;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .whatsapp:hover {
+            background: #1ebe5d;
+        }
+
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: 0;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #3e2723;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+
+            .header {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                text-align: center;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .logo h1 {
+                font-size: 22px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            .card {
+                padding: 15px;
+            }
+
+            .whatsapp {
+                font-size: 16px;
+                padding: 12px;
+            }
+
+            iframe {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1047/1047462.png">
+            <h1>Café Tarapoto</h1>
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="index.html#menu">Menú</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Contáctanos</h2>
+
+        <!-- WhatsApp -->
+        <div class="card">
+            <h3>📱 Escríbenos por WhatsApp</h3>
+            <a class="whatsapp" href="https://wa.me/914952354" target="_blank">
+                Enviar mensaje
+            </a>
+        </div>
+
+        <!-- Ubicación -->
+        <div class="card">
+            <h3>📍 Ubicación</h3>
+            <iframe src="https://www.google.com/maps?q=Tarapoto&output=embed">
+            </iframe>
+        </div>
+
+        <!-- Horarios -->
+        <div class="card">
+            <h3>🕒 Horarios de atención</h3>
+            <p>Lunes - Viernes: 7:00 AM - 9:00 PM</p>
+            <p>Sábados: 8:00 AM - 10:00 PM</p>
+            <p>Domingos: 8:00 AM - 2:00 PM</p>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Café Tarapoto
+    </footer>
+
+</body>
+
+</html>

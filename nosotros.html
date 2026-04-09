@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Café Tarapoto</title>
+
+    <link href="https://fonts.google.com/specimen/Lobster+Two?preview.script=Latn"
+        rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Lobster Two', serif;
+            background: #f5f1ea;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #3e2723;
+            padding: 15px 30px;
+            color: white;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 40px;
+        }
+
+        .logo h1 {
+            font-family: 'Shadows Into Light', cursive;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #ffd54f;
+        }
+
+        .content {
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .content h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #3e2723;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+
+            .header {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+                text-align: center;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .logo h1 {
+                font-size: 22px;
+            }
+
+            .content h2 {
+                font-size: 22px;
+            }
+
+            .card {
+                padding: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/1047/1047462.png">
+            <h1>Café Tarapoto</h1>
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="index.html#menu">Menú</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>Sobre Nosotros</h2>
+
+        <div class="card">
+            <p>
+                En Café Tarapoto buscamos brindar una experiencia única con el sabor auténtico de la selva.
+                Nuestro objetivo es ofrecer productos de calidad en un ambiente acogedor.
+            </p>
+
+            <p>
+                Trabajamos con ingredientes frescos y seleccionados, cuidando cada detalle para que disfrutes
+                cada visita con nosotros.
+            </p>
+
+            <p>
+                ☕ Pasión por el café<br>
+                🌿 Ingredientes naturales<br>
+                ❤️ Atención de calidad
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Café Tarapoto
+    </footer>
+
+</body>
+
+</html>
